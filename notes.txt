@@ -1,1 +1,2 @@
 Przykładowy plik notes.txt
+Druga linia tekstu
